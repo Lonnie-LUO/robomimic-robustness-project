@@ -1,0 +1,14 @@
+**/__pycache__/
+**/.pytest_cache/
+*.pyc
+
+robomimic/datasets/
+robomimic/bc_trained_models/**/*.pth
+robomimic/robustness_results/**/*.mp4
+*.hdf5
+
+**/.git_backup/
+**/*.egg-info/
+*.mp4
+**/MUJOCO_LOG.TXT
+robosuite/robosuite/macros_private.py

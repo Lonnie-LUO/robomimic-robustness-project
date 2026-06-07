@@ -1,0 +1,92 @@
+{
+    "agent": "/home/jiahao/ljh/robomimic/bc_trained_models/bc_lift_clean/20260603153734/last.pth",
+    "corruption": "occlusion",
+    "corruption_settings": {
+        "type": "occlusion",
+        "image_names": [
+            "agentview_image",
+            "robot0_eye_in_hand_image"
+        ],
+        "brightness_range": [
+            0.97,
+            1.03
+        ],
+        "contrast_range": [
+            0.97,
+            1.03
+        ],
+        "saturation_range": [
+            0.97,
+            1.03
+        ],
+        "hue_range": [
+            -0.005,
+            0.005
+        ],
+        "noise_std": 10.0,
+        "occlusion_size": 12,
+        "occlusion_value": 0
+    },
+    "seed": 0,
+    "corruption_seed": 1000,
+    "n_rollouts": 10,
+    "horizon": 400,
+    "average_stats": {
+        "Return": 0.5,
+        "Horizon": 248.6,
+        "Success_Rate": 0.5,
+        "Num_Success": 5.0
+    },
+    "rollouts": [
+        {
+            "Return": 1.0,
+            "Horizon": 73,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 51,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 113,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 400,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 400,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 47,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 400,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 400,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 202,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 400,
+            "Success_Rate": 0.0
+        }
+    ]
+}

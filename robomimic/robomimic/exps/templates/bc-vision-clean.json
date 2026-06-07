@@ -1,0 +1,59 @@
+{
+    "algo_name": "bc",
+    "experiment": {
+        "name": "bc_vision_clean",
+        "epoch_every_n_steps": 100,
+        "validation_epoch_every_n_steps": 10,
+        "validate": true,
+        "render_video": false,
+        "rollout": {
+            "enabled": false
+        }
+    },
+    "train": {
+        "output_dir": "../bc_trained_models",
+        "num_data_workers": 4,
+        "hdf5_cache_mode": "all",
+        "hdf5_filter_key": "train",
+        "hdf5_validation_filter_key": "valid",
+        "cuda": true,
+        "seq_length": 1,
+        "batch_size": 512,
+        "num_epochs": 100
+    },
+    "observation": {
+        "modalities": {
+            "obs": {
+                "low_dim": [
+                    "robot0_eef_pos",
+                    "robot0_eef_quat",
+                    "robot0_gripper_qpos"
+                ],
+                "rgb": [
+                    "agentview_image",
+                    "robot0_eye_in_hand_image"
+                ]
+            }
+        },
+        "encoder": {
+            "rgb": {
+                "core_class": "VisualCore",
+                "core_kwargs": {},
+                "obs_randomizer_class": null,
+                "obs_randomizer_kwargs": {}
+            }
+        }
+    },
+    "algo": {
+        "actor_layer_dims": [
+            1024,
+            1024
+        ],
+        "gmm": {
+            "enabled": false
+        },
+        "rnn": {
+            "enabled": false
+        }
+    }
+}

@@ -1,0 +1,103 @@
+{
+    "algo_name": "bc",
+    "experiment": {
+        "name": "bc_rnn_gmm_vision_clean",
+        "save": {
+            "every_n_epochs": 10,
+            "enabled": true,
+            "every_n_seconds": null,
+            "epochs": [],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": true
+        },
+        "epoch_every_n_steps": 500,
+        "validation_epoch_every_n_steps": 50,
+        "validate": true,
+        "render_video": false,
+        "rollout": {
+            "enabled": true,
+            "n": 50,
+            "horizon": 400,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+        },
+        "keep_all_videos": false,
+        "video_skip": 5
+    },
+    "train": {
+        "output_dir": "../bc_trained_models",
+        "num_data_workers": 4,
+        "hdf5_cache_mode": "all",
+        "hdf5_filter_key": "train",
+        "hdf5_validation_filter_key": "valid",
+        "cuda": true,
+        "seq_length": 10,
+        "batch_size": 16,
+        "num_epochs": 200
+    },
+    "observation": {
+        "modalities": {
+            "obs": {
+                "low_dim": [
+                    "robot0_eef_pos",
+                    "robot0_eef_quat",
+                    "robot0_gripper_qpos"
+                ],
+                "rgb": [
+                    "agentview_image",
+                    "robot0_eye_in_hand_image"
+                ]
+            }
+        },
+        "encoder": {
+            "rgb": {
+                "core_class": "VisualCore",
+                "core_kwargs": {
+                    "feature_dimension": 64,
+                    "backbone_class": "ResNet18Conv",
+                    "backbone_kwargs": {
+                        "pretrained": false,
+                        "input_coord_conv": false
+                    },
+                    "pool_class": "SpatialSoftmax",
+                    "pool_kwargs": {
+                        "num_kp": 32,
+                        "learnable_temperature": false,
+                        "temperature": 1.0,
+                        "noise_std": 0.0
+                    }
+                },
+                "obs_randomizer_class": "CropRandomizer",
+                "obs_randomizer_kwargs": {
+                    "crop_height": 76,
+                    "crop_width": 76,
+                    "num_crops": 1,
+                    "pos_enc": false
+                }
+            }
+        }
+    },
+    "algo": {
+        "actor_layer_dims": [],
+        "gmm": {
+            "enabled": true,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+        },
+        "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 1000,
+            "rnn_type": "LSTM",
+            "num_layers": 2,
+            "open_loop": false,
+            "kwargs": {
+                "bidirectional": false
+            }
+        }
+    }
+}
