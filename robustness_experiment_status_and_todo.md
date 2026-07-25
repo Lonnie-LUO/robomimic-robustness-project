@@ -151,6 +151,7 @@ occlusion: occlusion_size = 32, occlusion_value = 0
 |---|---:|---:|---:|---:|---:|---:|---|
 | Clean BC | 0.66 | 0.32 | 0.46 | 0.20 | 0.327 | 0.20 | self-trained clean from official init; stronger Tool profile |
 | VDR | 0.60 | 0.66 | 0.66 | 0.40 | TBD | TBD | retraining with 240px occlusion profile |
+| Old Ours | 0.66 | 0.58 | 0.62 | 0.38 | 
 | RVR-SC-2Stage | 0.64 | 0.66 | 0.70 | 0.58 | TBD | TBD | Stage1/Stage2 pending |
 
 Tool Hang 结论：
