@@ -1,0 +1,155 @@
+{
+    "algo_name": "bc",
+    "experiment": {
+        "name": "bc_rnn_gmm_tool_hang_weaker_strength_ft",
+        "save": {
+            "every_n_epochs": 20,
+            "enabled": true,
+            "every_n_seconds": null,
+            "epochs": [],
+            "on_best_validation": false,
+            "on_best_rollout_return": false,
+            "on_best_rollout_success_rate": false
+        },
+        "epoch_every_n_steps": 500,
+        "validation_epoch_every_n_steps": 50,
+        "validate": true,
+        "render_video": false,
+        "rollout": {
+            "enabled": false,
+            "n": 50,
+            "horizon": 700,
+            "rate": 10,
+            "warmstart": 0,
+            "terminate_on_success": true
+        },
+        "keep_all_videos": false,
+        "video_skip": 5,
+        "ckpt_path": "bc_trained_models/tool_hang_clean_best.pth"
+    },
+    "train": {
+        "output_dir": "../bc_trained_models",
+        "num_data_workers": 2,
+        "hdf5_cache_mode": "low_dim",
+        "hdf5_filter_key": "train",
+        "hdf5_validation_filter_key": "valid",
+        "cuda": true,
+        "seq_length": 10,
+        "batch_size": 16,
+        "num_epochs": 60
+    },
+    "observation": {
+        "modalities": {
+            "obs": {
+                "low_dim": [
+                    "robot0_eef_pos",
+                    "robot0_eef_quat",
+                    "robot0_gripper_qpos"
+                ],
+                "rgb": [
+                    "sideview_image",
+                    "robot0_eye_in_hand_image"
+                ]
+            }
+        },
+        "encoder": {
+            "rgb": {
+                "core_class": "VisualCore",
+                "core_kwargs": {
+                    "feature_dimension": 64,
+                    "backbone_class": "ResNet18Conv",
+                    "backbone_kwargs": {
+                        "pretrained": false,
+                        "input_coord_conv": false
+                    },
+                    "pool_class": "SpatialSoftmax",
+                    "pool_kwargs": {
+                        "num_kp": 32,
+                        "learnable_temperature": false,
+                        "temperature": 1.0,
+                        "noise_std": 0.0
+                    }
+                },
+                "obs_randomizer_class": [
+                    "RobustVisionRandomizer",
+                    "CropRandomizer"
+                ],
+                "obs_randomizer_kwargs": [
+                    {
+                        "clean_prob": 0.5,
+                        "color_prob": 0.16666666666666666,
+                        "noise_prob": 0.16666666666666666,
+                        "occlusion_prob": 0.16666666666666666,
+                        "brightness_range": [
+                            0.925,
+                            1.075
+                        ],
+                        "contrast_range": [
+                            0.925,
+                            1.075
+                        ],
+                        "saturation_range": [
+                            0.925,
+                            1.075
+                        ],
+                        "hue_range": [
+                            -0.015,
+                            0.015
+                        ],
+                        "noise_std": 0.0196078431372549,
+                        "occlusion_size_range": [
+                            4,
+                            7
+                        ],
+                        "occlusion_value": 0.5,
+                        "noise_std_range": [
+                            0.0,
+                            0.04901960784313725
+                        ],
+                        "occlusion_value_range": [
+                            0.0,
+                            0.5
+                        ]
+                    },
+                    {
+                        "crop_height": 216,
+                        "crop_width": 216,
+                        "num_crops": 1,
+                        "pos_enc": false
+                    }
+                ]
+            }
+        }
+    },
+    "algo": {
+        "actor_layer_dims": [],
+        "gmm": {
+            "enabled": true,
+            "num_modes": 5,
+            "min_std": 0.0001,
+            "std_activation": "softplus",
+            "low_noise_eval": true
+        },
+        "rnn": {
+            "enabled": true,
+            "horizon": 10,
+            "hidden_dim": 1000,
+            "rnn_type": "LSTM",
+            "num_layers": 2,
+            "open_loop": false,
+            "kwargs": {
+                "bidirectional": false
+            }
+        },
+        "optim_params": {
+            "policy": {
+                "learning_rate": {
+                    "initial": 3e-05,
+                    "decay_factor": 0.1,
+                    "epoch_schedule": [],
+                    "scheduler_type": "multistep"
+                }
+            }
+        }
+    }
+}

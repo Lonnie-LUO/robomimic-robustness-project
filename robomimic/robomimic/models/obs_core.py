@@ -901,6 +901,8 @@ class RobustVisionRandomizer(Randomizer):
         occlusion_size_range=(8, 14),
         occlusion_value=0.5,
         occlusion_value_range=None,
+        sequence_consistent=False,
+        sequence_length=None,
     ):
         super(RobustVisionRandomizer, self).__init__()
         assert len(input_shape) == 3  # (C, H, W)
@@ -925,6 +927,8 @@ class RobustVisionRandomizer(Randomizer):
         self.occlusion_size_range = tuple(int(x) for x in occlusion_size_range)
         self.occlusion_value = float(occlusion_value)
         self.occlusion_value_range = None if occlusion_value_range is None else tuple(float(x) for x in occlusion_value_range)
+        self.sequence_consistent = bool(sequence_consistent)
+        self.sequence_length = None if sequence_length is None else int(sequence_length)
         assert self.noise_std >= 0.0
         if self.noise_std_range is not None:
             assert len(self.noise_std_range) == 2
@@ -935,6 +939,9 @@ class RobustVisionRandomizer(Randomizer):
             assert 0.0 <= self.occlusion_value_range[0] <= self.occlusion_value_range[1] <= 1.0
         assert 0 < self.occlusion_size_range[0] <= self.occlusion_size_range[1]
         assert self.occlusion_size_range[1] <= min(input_shape[1], input_shape[2])
+        if self.sequence_consistent:
+            assert self.sequence_length is not None
+            assert self.sequence_length > 0
 
     def output_shape_in(self, input_shape=None):
         return list(input_shape)
@@ -953,8 +960,16 @@ class RobustVisionRandomizer(Randomizer):
 
         out = inputs.clone()
         if len(out.shape) == 4:
-            for batch_index in range(out.shape[0]):
-                out[batch_index : batch_index + 1] = self._apply_group(out[batch_index : batch_index + 1])
+            if self.sequence_consistent:
+                assert out.shape[0] % self.sequence_length == 0
+                flat_shape = out.shape
+                out = out.reshape(-1, self.sequence_length, *out.shape[1:])
+                for batch_index in range(out.shape[0]):
+                    out[batch_index] = self._apply_group(out[batch_index])
+                out = out.reshape(flat_shape)
+            else:
+                for batch_index in range(out.shape[0]):
+                    out[batch_index : batch_index + 1] = self._apply_group(out[batch_index : batch_index + 1])
         else:
             for batch_index in range(out.shape[0]):
                 out[batch_index] = self._apply_group(out[batch_index])
@@ -1024,7 +1039,8 @@ class RobustVisionRandomizer(Randomizer):
             "RobustVisionRandomizer(input_shape={}, clean_prob={}, color_prob={}, noise_prob={}, "
             "occlusion_prob={}, brightness_range={}, contrast_range={}, saturation_range={}, "
             "hue_range={}, noise_std={}, noise_std_range={}, occlusion_size_range={}, "
-            "occlusion_value={}, occlusion_value_range={})"
+            "occlusion_value={}, occlusion_value_range={}, sequence_consistent={}, "
+            "sequence_length={})"
         ).format(
             self.input_shape,
             self.clean_prob,
@@ -1040,5 +1056,7 @@ class RobustVisionRandomizer(Randomizer):
             self.occlusion_size_range,
             self.occlusion_value,
             self.occlusion_value_range,
+            self.sequence_consistent,
+            self.sequence_length,
         )
 

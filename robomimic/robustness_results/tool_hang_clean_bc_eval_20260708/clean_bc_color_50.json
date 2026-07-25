@@ -1,0 +1,292 @@
+{
+    "agent": "/home/jiahao/ljh/robomimic/bc_trained_models/bc_rnn_gmm_tool_official_init_ft_lr3e5_select50_e24_start5/20260707180221/models/model_epoch_20_image_v15_240_compressed_success_0.56.pth",
+    "corruption": "color",
+    "corruption_settings": {
+        "type": "color",
+        "image_names": [
+            "sideview_image",
+            "robot0_eye_in_hand_image"
+        ],
+        "brightness_range": [
+            0.95,
+            1.05
+        ],
+        "contrast_range": [
+            0.95,
+            1.05
+        ],
+        "saturation_range": [
+            0.95,
+            1.05
+        ],
+        "hue_range": [
+            -0.01,
+            0.01
+        ],
+        "noise_std": 10.0,
+        "occlusion_size": 12,
+        "occlusion_value": 128
+    },
+    "seed": 0,
+    "corruption_seed": 1000,
+    "n_rollouts": 50,
+    "horizon": 700,
+    "average_stats": {
+        "Return": 0.44,
+        "Horizon": 587.04,
+        "Success_Rate": 0.44,
+        "Num_Success": 22.0
+    },
+    "rollouts": [
+        {
+            "Return": 1.0,
+            "Horizon": 588,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 450,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 359,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 679,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 486,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 499,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 437,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 570,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 498,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 361,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 338,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 347,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 309,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 446,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 535,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 363,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 383,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 469,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 431,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 352,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 437,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        },
+        {
+            "Return": 1.0,
+            "Horizon": 415,
+            "Success_Rate": 1.0
+        },
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        }
+    ]
+}

@@ -8,6 +8,35 @@ import robomimic.envs.env_base as EB
 from robomimic.utils.log_utils import log_warning
 
 
+def upgrade_legacy_controller_configs(controller_configs):
+    """Convert legacy robosuite single-part controller configs to composite configs."""
+    if not isinstance(controller_configs, dict):
+        return controller_configs
+    if "body_parts" in controller_configs:
+        return controller_configs
+    if controller_configs.get("type") not in {"OSC_POSE", "OSC_POSITION", "IK_POSE"}:
+        return controller_configs
+
+    part_controller = deepcopy(controller_configs)
+    if "damping" in part_controller and "damping_ratio" not in part_controller:
+        part_controller["damping_ratio"] = part_controller.pop("damping")
+    if "damping_limits" in part_controller and "damping_ratio_limits" not in part_controller:
+        part_controller["damping_ratio_limits"] = part_controller.pop("damping_limits")
+
+    control_delta = part_controller.pop("control_delta", None)
+    if control_delta is not None and "input_type" not in part_controller:
+        part_controller["input_type"] = "delta" if control_delta else "absolute"
+    part_controller.setdefault("input_ref_frame", "base")
+    part_controller.setdefault("gripper", {"type": "GRIP"})
+
+    return {
+        "type": "BASIC",
+        "body_parts": {
+            "right": part_controller,
+        },
+    }
+
+
 def get_env_class(env_meta=None, env_type=None, env=None):
     """
     Return env class from either env_meta, env_type, or env.
@@ -226,7 +255,9 @@ def create_env_from_metadata(
     if env_name is None:
         env_name = env_meta["env_name"]
     env_type = get_env_type(env_meta=env_meta)
-    env_kwargs = env_meta["env_kwargs"]
+    env_kwargs = deepcopy(env_meta["env_kwargs"])
+    if "controller_configs" in env_kwargs:
+        env_kwargs["controller_configs"] = upgrade_legacy_controller_configs(env_kwargs["controller_configs"])
     env_kwargs["env_name"] = env_name
     lang = env_meta.get("lang", None)
 

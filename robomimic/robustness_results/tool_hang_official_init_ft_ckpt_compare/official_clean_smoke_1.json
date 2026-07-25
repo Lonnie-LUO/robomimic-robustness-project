@@ -1,0 +1,47 @@
+{
+    "agent": "/home/jiahao/ljh/robomimic/bc_trained_models/tool_hang_official/tool_hang_ph_image_epoch_440_succ_74.pth",
+    "corruption": "clean",
+    "corruption_settings": {
+        "type": "clean",
+        "image_names": [
+            "sideview_image",
+            "robot0_eye_in_hand_image"
+        ],
+        "brightness_range": [
+            0.97,
+            1.03
+        ],
+        "contrast_range": [
+            0.97,
+            1.03
+        ],
+        "saturation_range": [
+            0.97,
+            1.03
+        ],
+        "hue_range": [
+            -0.005,
+            0.005
+        ],
+        "noise_std": 10.0,
+        "occlusion_size": 12,
+        "occlusion_value": 128
+    },
+    "seed": 0,
+    "corruption_seed": 1000,
+    "n_rollouts": 1,
+    "horizon": 700,
+    "average_stats": {
+        "Return": 0.0,
+        "Horizon": 700.0,
+        "Success_Rate": 0.0,
+        "Num_Success": 0.0
+    },
+    "rollouts": [
+        {
+            "Return": 0.0,
+            "Horizon": 700,
+            "Success_Rate": 0.0
+        }
+    ]
+}

@@ -28,6 +28,21 @@ from torch.utils.data import DataLoader
 REGISTERED_ALGO_FACTORY_FUNCS = OrderedDict()
 
 
+def upgrade_legacy_state_dict_keys(state_dict):
+    """
+    Map legacy visual encoder state_dict keys to the current VisualCore names.
+
+    Older robomimic checkpoints saved VisualCore submodules as vis_core and
+    pool_net. Current checkpoints save the same modules as backbone and pool.
+    """
+    upgraded = OrderedDict()
+    for key, value in state_dict.items():
+        key = key.replace(".vis_core.", ".backbone.")
+        key = key.replace(".pool_net.", ".pool.")
+        upgraded[key] = value
+    return upgraded
+
+
 def register_algo_factory_func(algo_name):
     """
     Function decorator to register algo factory functions that map algo configs to algo class names.
@@ -350,6 +365,7 @@ class Algo(object):
             model_dict = {"nets": model_dict}
             model_dict["optimizers"] = {}
             model_dict["lr_schedulers"] = {}
+        model_dict["nets"] = upgrade_legacy_state_dict_keys(model_dict["nets"])
         self.nets.load_state_dict(model_dict["nets"])
         if load_optimizers:
             TorchUtils.load_state_dict(self.optimizers, model_dict["optimizers"])

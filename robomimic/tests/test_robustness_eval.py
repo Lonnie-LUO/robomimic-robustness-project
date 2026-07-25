@@ -146,3 +146,25 @@ def test_square_profile_only_strengthens_color_defaults():
     assert args.noise_std == 10.0
     assert args.occlusion_size == 12
     assert args.occlusion_value == 128
+
+
+def test_tool_hang_profile_sets_240px_perturbations():
+    args = build_parser().parse_args([
+        "--agent", "model.pth",
+        "--corruption", "color",
+        "--perturbation_profile", "tool_hang",
+    ])
+
+    apply_perturbation_profile(args)
+
+    assert args.brightness_min == 0.85
+    assert args.brightness_max == 1.15
+    assert args.contrast_min == 0.85
+    assert args.contrast_max == 1.15
+    assert args.saturation_min == 0.85
+    assert args.saturation_max == 1.15
+    assert args.hue_min == -0.03
+    assert args.hue_max == 0.03
+    assert args.noise_std == 25.0
+    assert args.occlusion_size == 32
+    assert args.occlusion_value == 0

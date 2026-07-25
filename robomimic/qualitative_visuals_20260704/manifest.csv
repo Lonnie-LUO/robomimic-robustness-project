@@ -1,0 +1,102 @@
+kind,task,method,corruption,seed,corruption_seed,rollout_index,success,horizon,video_path,figure_path,note
+perturbation_example,lift,clean_bc,clean,0,1000,1,1.0,115,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/lift/clean_candidate001.mp4,,candidate
+perturbation_example,lift,clean_bc,clean,0,1000,2,1.0,46,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/lift/clean_candidate002.mp4,,candidate
+perturbation_example,lift,clean_bc,clean,0,1000,3,1.0,43,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/lift/clean_candidate003.mp4,,candidate
+perturbation_example,lift,clean_bc,color,0,1000,1,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/lift/color_candidate001.mp4,,candidate
+perturbation_example,lift,clean_bc,color,0,1000,2,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/lift/color_candidate002.mp4,,candidate
+perturbation_example,lift,clean_bc,color,0,1000,3,1.0,42,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/lift/color_candidate003.mp4,,candidate
+perturbation_example,lift,clean_bc,noise,0,1000,1,1.0,48,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/lift/noise_candidate001.mp4,,candidate
+perturbation_example,lift,clean_bc,noise,0,1000,2,1.0,41,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/lift/noise_candidate002.mp4,,candidate
+perturbation_example,lift,clean_bc,noise,0,1000,3,1.0,41,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/lift/noise_candidate003.mp4,,candidate
+perturbation_example,lift,clean_bc,occlusion,0,1000,1,1.0,63,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/lift/occlusion_candidate001.mp4,,candidate
+perturbation_example,lift,clean_bc,occlusion,0,1000,2,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/lift/occlusion_candidate002.mp4,,candidate
+perturbation_example,lift,clean_bc,occlusion,0,1000,3,1.0,59,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/lift/occlusion_candidate003.mp4,,candidate
+perturbation_example,can,clean_bc,clean,0,1000,1,1.0,120,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/can/clean_candidate001.mp4,,candidate
+perturbation_example,can,clean_bc,clean,0,1000,2,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/can/clean_candidate002.mp4,,candidate
+perturbation_example,can,clean_bc,clean,0,1000,3,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/can/clean_candidate003.mp4,,candidate
+perturbation_example,can,clean_bc,color,0,1000,1,1.0,118,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/can/color_candidate001.mp4,,candidate
+perturbation_example,can,clean_bc,color,0,1000,2,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/can/color_candidate002.mp4,,candidate
+perturbation_example,can,clean_bc,color,0,1000,3,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/can/color_candidate003.mp4,,candidate
+perturbation_example,can,clean_bc,noise,0,1000,1,1.0,120,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/can/noise_candidate001.mp4,,candidate
+perturbation_example,can,clean_bc,noise,0,1000,2,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/can/noise_candidate002.mp4,,candidate
+perturbation_example,can,clean_bc,noise,0,1000,3,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/can/noise_candidate003.mp4,,candidate
+perturbation_example,can,clean_bc,occlusion,0,1000,1,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/can/occlusion_candidate001.mp4,,candidate
+perturbation_example,can,clean_bc,occlusion,0,1000,2,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/can/occlusion_candidate002.mp4,,candidate
+perturbation_example,can,clean_bc,occlusion,0,1000,3,1.0,120,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/can/occlusion_candidate003.mp4,,candidate
+perturbation_example,square,clean_bc,clean,0,1000,1,1.0,158,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/square/clean_candidate001.mp4,,candidate
+perturbation_example,square,clean_bc,clean,0,1000,2,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/square/clean_candidate002.mp4,,candidate
+perturbation_example,square,clean_bc,clean,0,1000,3,1.0,201,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/square/clean_candidate003.mp4,,candidate
+perturbation_example,square,clean_bc,color,0,1000,1,1.0,145,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/square/color_candidate001.mp4,,candidate
+perturbation_example,square,clean_bc,color,0,1000,2,1.0,135,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/square/color_candidate002.mp4,,candidate
+perturbation_example,square,clean_bc,color,0,1000,3,1.0,210,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/square/color_candidate003.mp4,,candidate
+perturbation_example,square,clean_bc,noise,0,1000,1,1.0,167,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/square/noise_candidate001.mp4,,candidate
+perturbation_example,square,clean_bc,noise,0,1000,2,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/square/noise_candidate002.mp4,,candidate
+perturbation_example,square,clean_bc,noise,0,1000,3,1.0,259,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/square/noise_candidate003.mp4,,candidate
+perturbation_example,square,clean_bc,occlusion,0,1000,1,1.0,130,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/square/occlusion_candidate001.mp4,,candidate
+perturbation_example,square,clean_bc,occlusion,0,1000,2,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/square/occlusion_candidate002.mp4,,candidate
+perturbation_example,square,clean_bc,occlusion,0,1000,3,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/square/occlusion_candidate003.mp4,,candidate
+figure,lift_can_square,clean_bc,all,0,1000,,,,,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/figures/figure_visual_perturbation_examples.png,final perturbation grid
+failure_scan,square,vdr,occlusion,0,1000,1,1.0,130,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout001_success.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,2,1.0,162,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout002_success.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,3,1.0,230,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout003_success.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,4,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout004_failed.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,5,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout005_failed.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,6,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout006_failed.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,7,1.0,153,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout007_success.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,8,1.0,307,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout008_success.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,9,1.0,160,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout009_success.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,10,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout010_failed.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,11,1.0,201,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout011_success.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,12,1.0,145,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout012_success.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,13,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout013_failed.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,14,1.0,110,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout014_success.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,15,1.0,137,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout015_success.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,16,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout016_failed.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,17,1.0,148,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout017_success.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,18,1.0,126,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout018_success.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,19,1.0,119,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout019_success.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,20,1.0,171,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout020_success.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,21,1.0,204,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout021_success.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,22,1.0,136,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout022_success.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,23,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout023_failed.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,24,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout024_failed.mp4,,VDR failed
+failure_scan,square,vdr,occlusion,0,1000,25,1.0,148,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout025_success.mp4,,VDR failed
+failure_scan,square,ours_v22,occlusion,0,1000,1,1.0,134,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout001_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,2,1.0,122,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout002_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,3,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout003_failed.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,4,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout004_failed.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,5,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout005_failed.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,6,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout006_failed.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,7,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout007_failed.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,8,1.0,163,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout008_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,9,1.0,152,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout009_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,10,1.0,134,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout010_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,11,1.0,161,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout011_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,12,1.0,185,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout012_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,13,1.0,183,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout013_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,14,1.0,187,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout014_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,15,1.0,181,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout015_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,16,1.0,151,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout016_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,17,1.0,159,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout017_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,18,1.0,139,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout018_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,19,1.0,123,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout019_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,20,1.0,183,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout020_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,21,1.0,175,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout021_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,22,1.0,140,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout022_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,23,1.0,148,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout023_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,24,1.0,329,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout024_success.mp4,,Ours-v2.2 success
+failure_scan,square,ours_v22,occlusion,0,1000,25,1.0,122,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout025_success.mp4,,Ours-v2.2 success
+failure_case_selected,square,vdr,occlusion,0,1000,10,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout010_failed.mp4,,VDR failed
+failure_case_selected,square,ours_v22,occlusion,0,1000,10,1.0,134,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout010_success.mp4,,Ours-v2.2 success
+failure_case_selected,square,vdr,occlusion,0,1000,13,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout013_failed.mp4,,VDR failed
+failure_case_selected,square,ours_v22,occlusion,0,1000,13,1.0,183,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout013_success.mp4,,Ours-v2.2 success
+failure_case_selected,square,vdr,occlusion,0,1000,16,0.0,400,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/vdr/rollout016_failed.mp4,,VDR failed
+failure_case_selected,square,ours_v22,occlusion,0,1000,16,1.0,151,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/failure_scan/square_occlusion/ours_v22/rollout016_success.mp4,,Ours-v2.2 success
+figure,square,vdr_vs_ours_v22,occlusion,0,1000,,,,,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/figures/figure_square_occlusion_failure_cases.png,"validated cases from this scan: 10,13,16"
+perturbation_example,tool_hang,clean_bc,clean,0,1000,1,1.0,472,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/tool_hang/clean_candidate001.mp4,,tool_hang_candidate
+perturbation_example,tool_hang,clean_bc,color,0,1000,1,0.0,700,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/tool_hang/color_candidate001.mp4,,tool_hang_candidate
+perturbation_example,tool_hang,clean_bc,noise,0,1000,1,0.0,700,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/tool_hang/noise_candidate001.mp4,,tool_hang_candidate
+perturbation_example,tool_hang,clean_bc,occlusion,0,1000,1,0.0,700,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/raw_videos/perturbation_examples/tool_hang/occlusion_candidate001.mp4,,tool_hang_candidate
+figure,tool_hang,clean_bc,all,0,1000,,,,,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/figures/figure_tool_hang_visual_perturbation_examples.png,tool_hang perturbation grid
+figure,lift_can_square_tool_hang,clean_bc,all,0,1000,,,,,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/figures/figure_visual_perturbation_examples_with_tool_hang.png,four-task perturbation grid
+figure,lift_can_square_tool_hang,clean_bc,all,0,1000,,,,,/home/jiahao/ljh/robomimic/qualitative_visuals_20260704/figures/figure_visual_perturbation_examples_4tasks_table_times18.png,four-task perturbation table with visual scores

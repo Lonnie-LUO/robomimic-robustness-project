@@ -1,0 +1,47 @@
+{
+    "task": "tool_hang",
+    "corruption": "occlusion",
+    "profile": "tool_hang",
+    "scan_cases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+    ],
+    "valid_vdr_fail_ours_success_cases": [
+        3,
+        10,
+        16,
+        24
+    ],
+    "selected_cases": [
+        3,
+        10,
+        24
+    ],
+    "excluded_valid_but_visually_ambiguous_cases": [
+        16
+    ],
+    "selection_note": "Case 016 satisfies the scalar success criterion, but its terminal video is visually ambiguous for presentation. Cases 003, 010, and 024 are used for thesis/PPT visuals. GIF/MP4 files are sampled across the full rollout, not only the early segment."
+}

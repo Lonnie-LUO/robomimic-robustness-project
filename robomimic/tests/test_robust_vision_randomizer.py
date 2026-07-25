@@ -60,6 +60,33 @@ def test_robust_vision_randomizer_occlusion_is_fixed_within_sequence():
             assert torch.equal(first_mask, time_mask)
 
 
+def test_robust_vision_randomizer_flattened_rnn_batch_can_be_sequence_consistent():
+    randomizer = RobustVisionRandomizer(
+        input_shape=(3, 84, 84),
+        clean_prob=0.0,
+        color_prob=0.0,
+        noise_prob=0.0,
+        occlusion_prob=1.0,
+        occlusion_size_range=(10, 10),
+        occlusion_value=0.0,
+        sequence_consistent=True,
+        sequence_length=5,
+    )
+    randomizer.train()
+    images = torch.ones(10, 3, 84, 84)
+
+    output = randomizer.forward_in(images)
+
+    assert output.shape == images.shape
+    sequences = output.reshape(2, 5, 3, 84, 84)
+    for batch_index in range(sequences.shape[0]):
+        first_mask = torch.all(sequences[batch_index, 0] == 0.0, dim=0)
+        assert first_mask.sum().item() == 100
+        for time_index in range(1, sequences.shape[1]):
+            time_mask = torch.all(sequences[batch_index, time_index] == 0.0, dim=0)
+            assert torch.equal(first_mask, time_mask)
+
+
 def test_robust_vision_randomizer_samples_noise_std_range():
     randomizer = RobustVisionRandomizer(
         input_shape=(3, 84, 84),

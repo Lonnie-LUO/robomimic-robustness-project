@@ -3,9 +3,12 @@
 *.pyc
 
 robomimic/datasets/
+robomimic/bc_trained_models/
 robomimic/bc_trained_models/**/*.pth
 robomimic/robustness_results/**/*.mp4
 *.hdf5
+*.zip
+*.out
 
 **/.git_backup/
 **/*.egg-info/
